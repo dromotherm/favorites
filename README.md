@@ -1,3 +1,5 @@
+https://www.gard.gouv.fr/Actions-de-l-Etat/Agriculture/Reglementation-agricole-departementale/Surface-Minimale-d-Assujettissement
+
 # favorites
 my personal favorites
 
