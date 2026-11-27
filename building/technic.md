@@ -1,3 +1,4 @@
+
 https://www.cerema.fr/fr/actualites/retours-enseignements-conference-technique-territoriale-du
 
 https://www.cerema.fr/fr/actualites/equipe-recherche-bpe-developpe-valide-outil-simulation
@@ -5,6 +6,9 @@ https://www.cerema.fr/fr/actualites/equipe-recherche-bpe-developpe-valide-outil-
 https://www.cerema.fr/fr/actualites/rite-outil-evaluation-du-risque-inconfort-thermique-ete#toc-l-outil-rite
 
 # Regulation
+
+75F : https://75f.io
+entreprise spécialisée dans l'automatisation et la gestion énergétique des bâtiments via l'IoT et l'IA (contrôle CVC, capteurs connectés, optimisation énergétique), rachetée par Carrier.
 
 https://revolutionpi.com/success-stories/
 
