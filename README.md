@@ -146,7 +146,7 @@ https://www.optimistik.fr/
 
 https://meteoviva.com/
 
-https://riptideio.com/
+riptideio.com n'a plus l'air d'exister
 
 https://www.energy-pool.eu/fr/
 
